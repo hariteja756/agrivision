@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.py[cod]
+data/farmers.sqlite3
+models/crop_model.joblib
